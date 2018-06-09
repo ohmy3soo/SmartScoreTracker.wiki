@@ -1,5 +1,4 @@
 ### 
-# Smart Score Tracker
 This program automatically handles the score by judging the movement of the balls 
 through the video of a billiard table.   
 You can select only the billiard section of the incoming video 
