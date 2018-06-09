@@ -1,8 +1,8 @@
-### 
 This program automatically handles the score by judging the movement of the balls 
 through the video of a billiard table.   
 You can select only the billiard section of the incoming video 
 as the input value and display it on the video. 
+
 
 The following information can be displayed on the video.
 * Scoreboard
