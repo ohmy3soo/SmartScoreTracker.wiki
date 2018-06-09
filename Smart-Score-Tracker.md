@@ -14,3 +14,27 @@ The following information can be displayed on the video.
 
 These videos can also be saved as video files for each cue.
 
+
+# User Guide
+
+> Development Environment
+
+* macOS Sierra 10.12.6 (Also available in other OS)
+* Python 3.6.1 :: Anaconda custom (64-bit)
+* openCV 3.3.0
+
+
+> Before Start
+
+Since the color and size of the pool table, the size of the ball, and the position of the camera may be different, some settings are required before starting. You only need to set this up once.
+1. Pool table color setting
+
+By default, the pool table is set to blue. If you are using a green billiard table, you can change the default value.
+
+2. Pool table boundary setting
+
+The value may vary depending on the size of the billiard table, the size of the ball, and the location of the camera.
+
+<<< Function part implementation and further input >>>
+
+
