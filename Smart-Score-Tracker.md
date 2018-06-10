@@ -45,6 +45,6 @@ The value may vary depending on the size of the billiard table, the size of the 
 
 <<< Function part implementation and further input >>>
 
-
-
-
+# DEMO
+<img src="https://github.com/ohmy3soo/SmartScoreTracker/blob/master/WIKI/example.png" width="60%">
+https://www.youtube.com/watch?v=_f4YCTBORU8
