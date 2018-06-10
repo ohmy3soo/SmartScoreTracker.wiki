@@ -20,9 +20,7 @@ These videos can also be saved as video files for each cue.
 ### OUTPUT
 <img src="https://github.com/ohmy3soo/SmartScoreTracker/blob/master/WIKI/output.png" width="60%">
 
-
-
-
+## 
 # User Guide
 
 > Development Environment
@@ -44,8 +42,8 @@ By default, the pool table is set to blue. If you are using a green billiard tab
 The value may vary depending on the size of the billiard table, the size of the ball, and the location of the camera.
 
 <<< Function part implementation and further input >>>
-
+## 
 # DEMO
 <img src="https://github.com/ohmy3soo/SmartScoreTracker/blob/master/WIKI/example.png" width="60%">
 
-https://www.youtube.com/watch?v=_f4YCTBORU8
+https://youtu.be/4wgHXR7o3gI
