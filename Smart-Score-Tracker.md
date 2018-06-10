@@ -79,6 +79,6 @@ The value may vary depending on the size of the billiard table, the size of the 
 
 ## 
 # DEMO
-<img src="https://github.com/ohmy3soo/SmartScoreTracker/blob/master/WIKI/example.png" width="60%">
+<img src="https://github.com/ohmy3soo/SmartScoreTracker/blob/master/WIKI/sample.png" width="60%">
 
 https://youtu.be/4wgHXR7o3gI
